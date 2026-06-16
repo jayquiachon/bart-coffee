@@ -1,0 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800;900&family=Source+Sans+3:wght@400;500;600;700;800;900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+
+  --color-espresso: #2c1b10;
+  --color-bean: #4a2d1c;
+  --color-caramel: #c47a3a;
+  --color-latte: #f6eadb;
+  --color-cream: #fff8ec;
+  --color-soft: #fffdf8;
+  --color-walnut: #70513d;
+  --color-ink: #1f140d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #fff8ec;
+  color: #1f140d;
+  font-family: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection {
+  background: #c47a3a;
+  color: #fff8ec;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.coffee-texture {
+  background-image:
+    radial-gradient(ellipse at center, rgba(112, 67, 35, 0.45) 0 23%, transparent 24%),
+    radial-gradient(ellipse at center, rgba(70, 41, 22, 0.55) 0 22%, transparent 23%),
+    radial-gradient(ellipse at center, rgba(149, 91, 48, 0.35) 0 22%, transparent 23%);
+  background-size: 70px 42px, 86px 52px, 64px 38px;
+  background-position: 0 0, 35px 22px, 12px 8px;
+}
